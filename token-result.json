@@ -1,0 +1,16 @@
+{
+  "network": "https://api.devnet.solana.com",
+  "wallet": "6JL2kjkgP1tqZhNgYY5sWGuNQY2PxCwpW6c3Sv4smxWh",
+  "mint": "7225JUKDdpr4xnoghj1NHAC1NSMsqpH8hf3MWa83bxFt",
+  "myTokenAccount": "7kmZFCU4SdpKSRm71G7BtZtD3ow2hpXHESNxnpNKtvBH",
+  "recipient": "FrqjvfUoUUtcsFnHcEyQuKnSaaYPEpDBiLJ6NHAzZCn8",
+  "recipientTokenAccount": "HRUSfCphGxXdeov1pzwJyriPk9vLGeCC9vwkKgkWn8iu",
+  "txs": {
+    "create": "gr8CSHs6Tbz3w8aV9156cqHS6R5Ao1hKdJqEimzYsRBzjaGnq76CXMy2Qxx6yKKHvW7xJHxnFUr9DbuxybedfmC",
+    "mint": "4w1mvJfKDbLDWnzzBnpChRGt9yzpsjqgmzC8aafahBEVYJpDuUoTMmNfPbwiAp7wv5DPkmnAG181mmBYoGms6mCp",
+    "transfer": "3CFaMRXNnNgRtxEBMk8n47VuS44K3Gfvhja87Gu1nJ2Gz8PaQ5TbxbpACLb1Hx8Bn5qX2UY9g7reUkJ7Lqs3WaqV"
+  },
+  "explorer": {
+    "mint": "https://explorer.solana.com/address/7225JUKDdpr4xnoghj1NHAC1NSMsqpH8hf3MWa83bxFt?cluster=devnet"
+  }
+}

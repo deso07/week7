@@ -24,13 +24,13 @@ npm run token
 
 | | |
 |---|---|
-| Mint (токен) | `<MINT>` · [Explorer](https://explorer.solana.com/address/<MINT>?cluster=devnet) |
-| Мой кошелёк | `<WALLET>` |
-| Создание токена | [tx](https://explorer.solana.com/tx/<TX_CREATE>?cluster=devnet) |
-| Выпуск 1 000 000 BLDR | [tx](https://explorer.solana.com/tx/<TX_MINT>?cluster=devnet) |
-| Перевод 1 000 BLDR | [tx](https://explorer.solana.com/tx/<TX_TRANSFER>?cluster=devnet) |
+| Mint (токен) | `7225JUKDdpr4xnoghj1NHAC1NSMsqpH8hf3MWa83bxFt` · [Explorer](https://explorer.solana.com/address/7225JUKDdpr4xnoghj1NHAC1NSMsqpH8hf3MWa83bxFt?cluster=devnet) |
+| Мой кошелёк | `6JL2kjkgP1tqZhNgYY5sWGuNQY2PxCwpW6c3Sv4smxWh` |
+| Создание токена | [tx](https://explorer.solana.com/tx/gr8CSHs6Tbz3w8aV9156cqHS6R5Ao1hKdJqEimzYsRBzjaGnq76CXMy2Qxx6yKKHvW7xJHxnFUr9DbuxybedfmC?cluster=devnet) |
+| Выпуск 1 000 000 BLDR | [tx](https://explorer.solana.com/tx/4w1mvJfKDbLDWnzzBnpChRGt9yzpsjqgmzC8aafahBEVYJpDuUoTMmNfPbwiAp7wv5DPkmnAG181mmBYoGms6mCp?cluster=devnet) |
+| Перевод 1 000 BLDR | [tx](https://explorer.solana.com/tx/3CFaMRXNnNgRtxEBMk8n47VuS44K3Gfvhja87Gu1nJ2Gz8PaQ5TbxbpACLb1Hx8Bn5qX2UY9g7reUkJ7Lqs3WaqV?cluster=devnet) |
 
-Значения берутся из `token-result.json`, который скрипт сохраняет после запуска.
+Все адреса и подписи — в `token-result.json`.
 
 ## Что важно
 
