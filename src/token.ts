@@ -42,8 +42,8 @@ async function main() {
   const metadata: TokenMetadata = {
     mint: mint.publicKey,
     updateAuthority: payer.publicKey,
-    name: "Arna Token",
-    symbol: "ARNA",
+    name: "Builders Token",
+    symbol: "BLDR",
     uri: "https://raw.githubusercontent.com/solana-developers/opos-asset/main/assets/DeveloperPortal/metadata.json",
     additionalMetadata: [],
   };
@@ -71,13 +71,13 @@ async function main() {
   // 2. Выпуск (mint) на свой токен-аккаунт
   const mine = await getOrCreateAssociatedTokenAccount(conn, payer, mint.publicKey, payer.publicKey, false, "confirmed", undefined, TOKEN_2022_PROGRAM_ID);
   const s2 = await mintTo(conn, payer, mint.publicKey, mine.address, payer, units(SUPPLY), [], undefined, TOKEN_2022_PROGRAM_ID);
-  console.log(`[2/4] Выпущено ${SUPPLY} ARNA на ${mine.address.toBase58()}`);
+  console.log(`[2/4] Выпущено ${SUPPLY} BLDR на ${mine.address.toBase58()}`);
   console.log("      tx:", tx(s2));
 
   // 3. Перевод получателю
   const theirs = await getOrCreateAssociatedTokenAccount(conn, payer, mint.publicKey, RECIPIENT, true, "confirmed", undefined, TOKEN_2022_PROGRAM_ID);
   const s3 = await transferChecked(conn, payer, mine.address, mint.publicKey, theirs.address, payer, units(SEND), DECIMALS, [], undefined, TOKEN_2022_PROGRAM_ID);
-  console.log(`[3/4] Отправлено ${SEND} ARNA → ${RECIPIENT.toBase58()}`);
+  console.log(`[3/4] Отправлено ${SEND} BLDR → ${RECIPIENT.toBase58()}`);
   console.log("      tx:", tx(s3));
 
   // 4. Проверка: балансы и метаданные с цепочки
