@@ -1,0 +1,6 @@
+node_modules
+*.json.bak
+*-keypair.json
+id.json
+wallet.json
+.env

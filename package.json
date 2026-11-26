@@ -1,0 +1,13 @@
+{
+  "name": "week7-spl-token",
+  "private": true,
+  "scripts": {
+    "token": "tsx src/token.ts"
+  },
+  "dependencies": {
+    "@solana/spl-token": "^0.4.13",
+    "@solana/spl-token-metadata": "^0.1.6",
+    "@solana/web3.js": "^1.98.4"
+  },
+  "devDependencies": { "tsx": "^4.19.2", "typescript": "^5.6.3", "@types/node": "^22.9.0" }
+}
